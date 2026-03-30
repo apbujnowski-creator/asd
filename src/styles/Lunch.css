@@ -1,0 +1,279 @@
+.lunch-page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+  padding-bottom: 4rem;
+}
+
+.lunch-header {
+  background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.lunch-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.lunch-header p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+.lunch-info-banner {
+  background-color: white;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 2rem auto;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  border-left: 4px solid #FFD700;
+}
+
+.info-icon {
+  font-size: 1.5rem;
+  min-width: 30px;
+}
+
+.info-item strong {
+  color: #8B4513;
+  display: block;
+}
+
+.info-item p {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.lunch-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.lunch-container h2 {
+  color: #8B4513;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+.lunch-schedule {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.lunch-day-card {
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.lunch-day-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.day-header {
+  background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.day-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.week-range {
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+}
+
+.day-content {
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.lunch-item {
+  margin-bottom: 1rem;
+}
+
+.lunch-item:last-child {
+  margin-bottom: 0;
+}
+
+.lunch-item strong {
+  color: #8B4513;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.lunch-item p {
+  color: #555;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.day-footer {
+  background-color: #f9f9f9;
+  padding: 1rem;
+  text-align: center;
+  border-top: 2px solid #FFD700;
+}
+
+.price {
+  color: #8B4513;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.lunch-notes {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.lunch-notes h3 {
+  color: #8B4513;
+  margin-top: 0;
+}
+
+.lunch-notes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lunch-notes li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.lunch-notes li:last-child {
+  border-bottom: none;
+}
+
+.lunch-notes ul ul {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.lunch-notes ul ul li {
+  padding: 0.3rem 0;
+}
+
+.lunch-cta {
+  max-width: 1200px;
+  margin: 3rem auto;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #f9f9f9 0%, #f0f0f0 100%);
+  border-radius: 10px;
+  text-align: center;
+  border: 2px solid #8B4513;
+}
+
+.lunch-cta h3 {
+  color: #8B4513;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.lunch-cta p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 0.8rem 2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+  cursor: pointer;
+  border: none;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: #8B4513;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #A0522D;
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background-color: #FFD700;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background-color: #FFC700;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .lunch-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .lunch-info-banner {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .lunch-schedule {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,14 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # UTF-8 Encoding
+  AddDefaultCharset UTF-8
+  
+  # Nie rewrituj istniejace pliki i foldery
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  
+  # React Router - wszystko kieruj do index.html
+  RewriteRule ^ index.html [QSA,L]
+</IfModule>

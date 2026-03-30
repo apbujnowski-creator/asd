@@ -1,0 +1,106 @@
+.offer {
+  background-color: #fff;
+  padding: 4rem 2rem;
+  border-top: 2px solid #ddd;
+  border-bottom: 2px solid #ddd;
+}
+
+.offer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.offer h2 {
+  font-size: 2.5rem;
+  color: #8B4513;
+  margin-bottom: 3rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.offer-card {
+  background: linear-gradient(135deg, #f9f9f9 0%, #efefef 100%);
+  padding: 2rem;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border: 2px solid transparent;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  border-color: #8B4513;
+  background: linear-gradient(135deg, #fff 0%, #f5f5f5 100%);
+}
+
+.offer-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.offer-card h3 {
+  font-size: 1.3rem;
+  color: #8B4513;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.offer-card p {
+  color: #666;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.offer-btn {
+  display: inline-block;
+  padding: 0.7rem 1.5rem;
+  background-color: #8B4513;
+  color: white;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.offer-btn:hover {
+  background-color: #A0522D;
+  transform: scale(1.05);
+}
+
+.facebook-note {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 2rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .offer {
+    padding: 2rem 1rem;
+  }
+
+  .offer h2 {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+
+  .offer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .offer-card {
+    padding: 1.5rem;
+  }
+}
